@@ -41,6 +41,23 @@ class MyApp extends StatelessWidget {
         colorScheme: ColorScheme.fromSeed(seedColor: Colors.deepPurple),
         // Cria um esquema de cores baseado em uma cor principal (roxo escuro).
       ),
+      //Opcao abaixo para usar um tema escuro:
+      /*theme: ThemeData(
+      brightness: Brightness.light,
+      colorScheme: ColorScheme.light(
+      background: Colors.lightBlue[100]!,
+      surface: Colors.lightBlue[50]!,
+      primary: Colors.deepPurple,
+    ),
+  ),
+      darkTheme: ThemeData(
+      brightness: Brightness.dark,
+      colorScheme: ColorScheme.dark(
+      background: Colors.grey[900]!,
+      surface: Colors.grey[800]!,
+      primary: Colors.deepPurple,
+    ),
+  ),*/
       home: const HomeScreen(title: 'Flutter Demo Home Page'),
       // Define a tela inicial do app (HomeScreen) com um título.
     );
